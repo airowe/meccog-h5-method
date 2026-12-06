@@ -1,0 +1,5 @@
+*.xlsx
+*.numbers
+ft/
+method.local.json
+.DS_Store
